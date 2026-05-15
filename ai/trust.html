@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>인증 및 신뢰 | (주) 비에이텍</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/variables.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+        .page-header {
+            padding: 160px 0 60px;
+            background-color: var(--bg-divider);
+            text-align: center;
+        }
+        .cert-info {
+            font-size: 0.9rem;
+            color: var(--primary-color);
+            margin: 16px 0;
+            padding: 12px;
+            background: rgba(14, 165, 233, 0.05);
+            border-radius: 12px;
+            font-weight: 500;
+        }
+        .cert-desc {
+            color: var(--text-body);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-water"></i> 비에이텍
+            </a>
+            <nav class="nav-links">
+                <a href="./index.html">홈</a>
+                <a href="./about.html">회사소개</a>
+                <a href="./equipment.html">장비 및 기술</a>
+                <a href="./trust.html" class="active">인증 및 신뢰</a>
+                <a href="./contact.html">오시는 길 / 연락처</a>
+            </nav>
+            <div class="hamburger"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 class="section-title">Trust & Certificates</h1>
+            <p class="section-subtitle">(주)비에이텍은 엄격한 품질 관리와 공인된 인증을 통해 수처리 산업의 표준을 제시합니다.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container" style="padding: 100px 0;">
+        <div class="certificate-grid">
+            <!-- ISO 9001 -->
+            <div class="cert-card equipment-card" data-pdf="./ISO9001인증서.pdf">
+                <i class="fa-solid fa-award"></i>
+                <h3>ISO 9001:2015</h3>
+                <div class="cert-info">
+                    인증번호: QI291124<br>
+                    유효기간: ~ 2027.08.22
+                </div>
+                <p class="cert-desc">국제 표준 규격에 맞춘 엄격한 품질 관리 시스템을 통해 고객 만족을 실현합니다.</p>
+                <div style="margin-top: 24px; color: var(--primary-color); font-weight: 600;">원본 확인 <i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+
+            <!-- KC 인증 -->
+            <div class="cert-card equipment-card" data-pdf="./KC인증서.pdf">
+                <i class="fa-solid fa-certificate"></i>
+                <h3>KC 위생안전기준 인증</h3>
+                <div class="cert-info">
+                    인증번호: KCW-2025-0163<br>
+                    유효기간: ~ 2027.09.18 (갱신완료)
+                </div>
+                <p class="cert-desc">깨끗한 수돗물 공급을 위해 한국물기술인증원의 엄격한 위생 기준을 통과했습니다.</p>
+                <div style="margin-top: 24px; color: var(--primary-color); font-weight: 600;">원본 확인 <i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+
+            <!-- Main-Biz -->
+            <div class="cert-card equipment-card" data-pdf="./메인비즈 확인서(기한27.09.13.).pdf">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Main-Biz 인증</h3>
+                <div class="cert-info">
+                    확인번호: 제 R180801-01794 호<br>
+                    유효기간: ~ 2027.09.13
+                </div>
+                <p class="cert-desc">지속적인 경영 혁신과 기술 고도화를 통해 성장 잠재력을 인정받은 혁신 기업입니다.</p>
+                <div style="margin-top: 24px; color: var(--primary-color); font-weight: 600;">원본 확인 <i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+
+            <!-- 지명원 -->
+            <div class="cert-card equipment-card" data-pdf="./지명원 (1).pdf">
+                <i class="fa-solid fa-file-pdf"></i>
+                <h3>기업 지명원</h3>
+                <div class="cert-info">
+                    비에이텍(주)<br>
+                    2026 최신판 업데이트
+                </div>
+                <p class="cert-desc">비에이텍의 연혁, 주요 실적 및 보유 기술력을 한눈에 확인할 수 있는 공식 문서입니다.</p>
+                <div style="margin-top: 24px; color: var(--primary-color); font-weight: 600;">원본 확인 <i class="fa-solid fa-magnifying-glass"></i></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <i class="fa-solid fa-water"></i> 비에이텍
+                    </a>
+                    <p>깨끗한 물을 만드는 기술력,<br>신뢰할 수 있는 펌프 전문 제조 기업입니다.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p><i class="fa-solid fa-location-dot"></i> 강원특별자치도 춘천시 퇴계공단2길 64</p>
+                    <p><i class="fa-solid fa-phone"></i> 033-264-9243</p>
+                    <p><i class="fa-solid fa-fax"></i> 033-251-5747</p>
+                    <p><i class="fa-solid fa-envelope"></i> gwf0123@hanmail.net</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <p><a href="about.html">회사소개</a></p>
+                    <p><a href="equipment.html">장비 및 기술</a></p>
+                    <p><a href="trust.html">인증 및 신뢰</a></p>
+                    <p><a href="contact.html">오시는 길 / 연락처</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 (주) 비에이텍. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating PDF Viewer Modal -->
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-container">
+            <div class="pdf-modal-header">
+                <h3 id="pdfTitle">유지관리 지침서</h3>
+                <div class="pdf-modal-actions">
+                    <div class="pdf-close-btn" title="닫기">
+                        <i class="fa-solid fa-xmark"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="pdf-modal-body">
+                <div class="pdf-loader">
+                    <div class="spinner"></div>
+                    <p>문서를 불러오는 중입니다...</p>
+                </div>
+                <iframe id="pdfFrame" src="" type="application/pdf" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="overlay"></div>
+    <div class="mobile-nav">
+        <i class="fa-solid fa-xmark close-menu"></i>
+        <a href="./index.html">홈</a>
+        <a href="./about.html">회사소개</a>
+        <a href="./equipment.html">장비 및 기술</a>
+        <a href="./trust.html">인증 및 신뢰</a>
+        <a href="./contact.html">오시는 길 / 연락처</a>
+    </div>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/equipment.js"></script>
+</body>
+</html>
